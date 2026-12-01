@@ -1,5 +1,5 @@
 {
- "count": 63,
+ "count": 65,
  "events": [
   {
    "category": "Community",
@@ -254,6 +254,25 @@
    "time": "11:00 AM",
    "title": "Christmas Bash Toy Drive & Show at Southampton Motor Speedway",
    "town": "Capron"
+  },
+  {
+   "category": "Arts & Culture",
+   "contact": "(757) 571-0042",
+   "cost": "Free",
+   "date": "2026-12-05",
+   "desc": "Free family morning of holiday arts and crafts for all ages at StoreHouse Coffee. Meet the Grinch, get a free photo, and enjoy a winter wonderland snow globe photo display.",
+   "details": "Free family morning of holiday arts and crafts for all ages. Meet the Grinch, free photo, and a winter wonderland snow globe photo display.",
+   "id": "ch-71-jingle-bells-ornaments-storehouse-2026",
+   "organizer": "StoreHouse Coffee and City of Franklin Parks & Recreation",
+   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/2752d1a372a0395d4c867ce2d3adf947.jpg",
+   "photoAi": true,
+   "place": "StoreHouse Coffee, 107 E. 2nd Ave, Franklin, VA",
+   "short": "Free holiday crafts, meet the Grinch, and a free photo at StoreHouse Coffee.",
+   "sourceName": "Franklin Southampton Economic Development",
+   "sourceUrl": "https://visitfranklinsouthamptonva.com/event/jingle-bells-and-ornaments-storehouse/",
+   "time": "11:00 AM - 12:30 PM",
+   "title": "Jingle Bells & Ornaments: Crafts & Photos with the Grinch",
+   "town": "Franklin"
   },
   {
    "category": "Parade",
@@ -841,6 +860,25 @@
    "town": "Franklin"
   },
   {
+   "category": "Parade",
+   "contact": "(757) 862-6235",
+   "cost": "Free",
+   "date": "2026-12-19",
+   "desc": "Small-town Christmas parade with festive floats, a visit from Mr. and Mrs. Santa, hot dogs and drinks from the Newsoms Ruritan Club, closing with a fireworks display. Free.",
+   "details": "Festive floats, Mr. and Mrs. Santa, hot dogs and drinks from the Newsoms Ruritan Club, fireworks to close. Free.",
+   "id": "ch-72-newsoms-christmas-parade-2026",
+   "organizer": "Newsoms Ruritan Club",
+   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/6f91237c307506177be6f4c203405161.jpg",
+   "photoAi": true,
+   "place": "Town of Newsoms, VA",
+   "short": "Festive floats, Mr. and Mrs. Santa, hot dogs, and fireworks to close.",
+   "sourceName": "Franklin Southampton Economic Development",
+   "sourceUrl": "https://visitfranklinsouthamptonva.com/event/newsoms-christmas-parade/",
+   "time": "5:00 PM - 7:00 PM",
+   "title": "Newsoms Christmas Parade",
+   "town": "Newsoms"
+  },
+  {
    "category": "Community",
    "cost": "See organizer",
    "date": "2026-12-19",
@@ -1098,6 +1136,6 @@
    "worthTheDrive": true
   }
  ],
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "version": 2
 }
