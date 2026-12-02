@@ -1,5 +1,5 @@
 {
- "count": 65,
+ "count": 61,
  "events": [
   {
    "category": "Community",
@@ -53,71 +53,6 @@
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/united-way-gingerbread-house-challenge-6257",
    "time": "All day",
    "title": "United Way Gingerbread House Challenge"
-  },
-  {
-   "category": "Festivals & Celebrations",
-   "contact": "Tobi Snyder, 757-705-2835 (call or text)",
-   "cost": "$20 per painting (per canvas)",
-   "date": "2026-12-01",
-   "desc": "Homeschool Grinch Paint Party, open to the public: paint a male or female Grinch design on a 6-inch x 6-inch canvas (about 2 hours); parents and adults welcome to paint too. Bring your own drink and a snack or appetizer to share.",
-   "details": "Registration: https://forms.gle/PqaVXhKLDx7gRTNe6 Note: Registration and prepayment required by November 27; completing the form gets an invoice from the artist. No painting experience necessary.",
-   "id": "ch-28-homeschool-paint-event",
-   "place": "VFW Post 4411, 3385 Beaverdam Rd, Franklin, VA",
-   "short": "Homeschool Paint event",
-   "sourceUrl": "https://fsachamber.chambermaster.com/events/details/homeschool-paint-event-6240",
-   "time": "10:00 AM – 12:00 PM",
-   "title": "Homeschool Paint event",
-   "town": "Franklin"
-  },
-  {
-   "category": "Arts & Culture",
-   "contact": "Send an Email link on the Chamber listing (no address shown)",
-   "cost": "See organizer",
-   "date": "2026-12-01",
-   "desc": "River Road Farm Tuesday Market, every Tuesday 4:30-6pm at 1300 N High St, Franklin, VA.",
-   "details": "River Road Farm Tuesday Market, every Tuesday 4:30-6pm at 1300 N High St, Franklin, VA.",
-   "id": "ch-44-river-road-farm-tuesday-markets",
-   "organizer": "River Road Farm",
-   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/339f196599267ef336727451bc9b9f7b.jpg",
-   "place": "River Road Farm, 1300 N. High St, Franklin",
-   "short": "River Road Farm Tuesday",
-   "sourceUrl": "https://fsachamber.chambermaster.com/events/details/river-road-farm-tuesday-markets-12-01-2026-4979",
-   "time": "4:30 PM – 6:00 PM",
-   "title": "River Road Farm Tuesday Markets",
-   "town": "Franklin"
-  },
-  {
-   "category": "Library",
-   "cost": "Free",
-   "date": "2026-12-01",
-   "desc": "Santa is coming to the Blackwater Regional Library, Franklin Branch. Bring the kids to share their wish lists, get a photo with Santa, pick out a library book, and take home a treat bag. Free for families.",
-   "details": "Free family event. Photos with Santa, treat bags, and book checkout.",
-   "id": "fs-meet-greet-santa-franklin-2026",
-   "organizer": "Blackwater Regional Library",
-   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/efd8caabc2bd.jpg",
-   "photoAi": true,
-   "place": "Blackwater Regional Library, Franklin Branch, 280 College Drive, Franklin, VA 23851",
-   "short": "Free photos with Santa and treat bags at the library.",
-   "sourceName": "Franklin Southampton Economic Development",
-   "sourceUrl": "https://visitfranklinsouthamptonva.com/event/meet-greet-with-santa-franklin/",
-   "time": "5:00 PM - 6:30 PM",
-   "title": "Meet & Greet with Santa",
-   "town": "Franklin"
-  },
-  {
-   "category": "Festivals & Celebrations",
-   "contact": "Tobi Snyder, 757-705-2835 (call or text)",
-   "cost": "$25 (for TWO 3-inch ceramic Christmas ornaments)",
-   "date": "2026-12-01",
-   "desc": "Christmas Ornament Paint Night, open to the public: paint two 3-inch ceramic Christmas ornaments in a festive evening of painting and Christmas cheer. Bring an appetizer or finger food to share; VFW membership is NOT required.",
-   "details": "Registration: https://forms.gle/j5FGmPZur9nJ7vaE9 Note: Registration and prepayment required by November 27; completing the form gets an invoice from the artist. No painting experience necessary.",
-   "id": "ch-29-ornament-paint-night",
-   "place": "VFW Post 4411, 3385 Beaverdam Rd, Franklin, VA",
-   "short": "Ornament Paint Night",
-   "sourceUrl": "https://fsachamber.chambermaster.com/events/details/ornament-paint-night-6241",
-   "time": "7:00 PM – 9:00 PM",
-   "title": "Ornament Paint Night",
-   "town": "Franklin"
   },
   {
    "category": "Community",
@@ -1136,6 +1071,6 @@
    "worthTheDrive": true
   }
  ],
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "version": 2
 }
