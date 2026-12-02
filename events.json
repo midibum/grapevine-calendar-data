@@ -1,5 +1,5 @@
 {
- "count": 61,
+ "count": 64,
  "events": [
   {
    "category": "Community",
@@ -532,6 +532,25 @@
    "worthTheDrive": true
   },
   {
+   "category": "Festivals & Celebrations",
+   "contact": "(757) 569-1178",
+   "cost": "$38 adults, $25 children (ages 4-12), $15 under 4",
+   "date": "2026-12-11",
+   "desc": "Festive family dinner with Santa at The Hubs Vine: roasted turkey dinner, storytelling with Santa, and photo opportunities. Reservations required.",
+   "details": "Roasted turkey dinner, storytelling with Santa, and photo opportunities. $38 adults (12+), $25 children 4-12, $15 toddlers under 4. Reservations required.",
+   "id": "ch-73-santa-supper-hubs-vine-2026",
+   "organizer": "The Hubs Vine",
+   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/4b5a1e2a7576520252b82d6b2cb0bb25.jpg",
+   "photoAi": true,
+   "place": "The Hubs Vine, 1459 Armory Dr, Franklin, VA",
+   "short": "Festive family dinner with Santa, turkey dinner and storytelling. Reservations required.",
+   "sourceName": "Franklin Southampton Economic Development",
+   "sourceUrl": "https://visitfranklinsouthamptonva.com/event/santa-supper-hubs-vine/",
+   "time": "6:00 PM - 8:00 PM",
+   "title": "Santa Supper at The Hubs Vine",
+   "town": "Franklin"
+  },
+  {
    "category": "Parade",
    "cost": "Free",
    "date": "2026-12-12",
@@ -741,6 +760,25 @@
    "town": "Franklin"
   },
   {
+   "category": "Arts & Culture",
+   "contact": "(757) 571-0042",
+   "cost": "Free",
+   "date": "2026-12-17",
+   "desc": "Free cozy family evening at StoreHouse Coffee: holiday storytime at 6:30 PM, then festive crafts, activities, and prizes. Ugly sweaters and festive attire encouraged; all ages welcome.",
+   "details": "Holiday storytime at 6:30 PM, festive crafts, activities, and prizes. Free; ugly sweaters and festive attire encouraged.",
+   "id": "ch-74-tinsel-tales-reading-night-storehouse-2026",
+   "organizer": "StoreHouse Coffee, City of Franklin Parks & Recreation, Blackwater Regional Library, and Early Childhood Western Tidewater",
+   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/e2b097f83632d494aeb51a216a000019.jpg",
+   "photoAi": true,
+   "place": "StoreHouse Coffee, 107 E. 2nd Ave, Franklin, VA",
+   "short": "Free holiday storytime, crafts and prizes at StoreHouse Coffee.",
+   "sourceName": "Franklin Southampton Economic Development",
+   "sourceUrl": "https://visitfranklinsouthamptonva.com/event/tinsel-tales-reading-night-storehouse-coffee/",
+   "time": "6:00 PM - 8:00 PM",
+   "title": "Tinsel & Tales: Family Reading Night at StoreHouse Coffee",
+   "town": "Franklin"
+  },
+  {
    "category": "Community",
    "cost": "Free",
    "date": "2026-12-18",
@@ -775,6 +813,25 @@
    "time": "6:00 PM - 8:00 PM",
    "title": "Wine & Watercolor with Kenny King",
    "town": "Courtland"
+  },
+  {
+   "category": "Community",
+   "contact": "(757) 562-4900",
+   "cost": "See organizer",
+   "date": "2026-12-18",
+   "desc": "Chamber member networking morning with fresh mini donuts from DonutNV, coffee, and Christmas cheer. Festive attire encouraged.",
+   "details": "Fresh mini donuts from DonutNV, coffee, and Christmas cheer. Festive attire encouraged.",
+   "id": "ch-75-brewing-up-business-christmas-2026",
+   "organizer": "Franklin-Southampton Area Chamber of Commerce",
+   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/a80954e8cb8b9b7a227950a72aa93ff6.jpg",
+   "photoAi": true,
+   "place": "Chamber Office, 108 W. 3rd Ave, Franklin, VA",
+   "short": "Chamber networking morning with mini donuts and coffee.",
+   "sourceName": "Franklin-Southampton Area Chamber of Commerce Events Calendar",
+   "sourceUrl": "https://fsachamber.chambermaster.com/events/details/brewing-up-business-christmas-edition-6262",
+   "time": "8:00 AM - 9:30 AM",
+   "title": "Brewing Up Business — Christmas Edition",
+   "town": "Franklin"
   },
   {
    "category": "Community",
