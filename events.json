@@ -1,5 +1,5 @@
 {
- "count": 60,
+ "count": 62,
  "events": [
   {
    "category": "Community",
@@ -140,24 +140,6 @@
    "worthTheDrive": true
   },
   {
-   "category": "Fundraiser",
-   "cost": "$20",
-   "date": "2026-12-05",
-   "desc": "A family-friendly holiday truck show and toy drive with custom trucks, show vehicles, vendors, awards and holiday fun, all supporting a community toy drive.",
-   "details": "A family-friendly holiday truck show and toy drive with custom trucks, show vehicles, vendors, awards and holiday fun, all supporting a community toy drive.",
-   "id": "fs-christmas-bash-toy-drive-speedway-2026",
-   "organizer": "Southampton Motor Speedway",
-   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/b663b380bc1b0a95cea4013b272d69f5.jpg",
-   "photoAi": true,
-   "place": "Southampton Motor Speedway, Capron, VA",
-   "short": "A family-friendly holiday truck show and toy drive.",
-   "sourceName": "Franklin Southampton Economic Development",
-   "sourceUrl": "https://visitfranklinsouthamptonva.com/event/christmas-bash-southampton-motor-speedway/",
-   "time": "11:00 AM - 5:00 PM",
-   "title": "Christmas Bash Toy Drive & Show at Southampton Motor Speedway",
-   "town": "Capron"
-  },
-  {
    "category": "Arts & Culture",
    "contact": "(757) 571-0042",
    "cost": "Free",
@@ -175,6 +157,24 @@
    "time": "11:00 AM - 12:30 PM",
    "title": "Jingle Bells & Ornaments: Crafts & Photos with the Grinch",
    "town": "Franklin"
+  },
+  {
+   "category": "Fundraiser",
+   "cost": "$20",
+   "date": "2026-12-05",
+   "desc": "A family-friendly holiday truck show and toy drive with custom trucks, show vehicles, vendors, awards and holiday fun, all supporting a community toy drive.",
+   "details": "A family-friendly holiday truck show and toy drive with custom trucks, show vehicles, vendors, awards and holiday fun, all supporting a community toy drive.",
+   "id": "fs-christmas-bash-toy-drive-speedway-2026",
+   "organizer": "Southampton Motor Speedway",
+   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/b663b380bc1b0a95cea4013b272d69f5.jpg",
+   "photoAi": true,
+   "place": "Southampton Motor Speedway, Capron, VA",
+   "short": "A family-friendly holiday truck show and toy drive.",
+   "sourceName": "Franklin Southampton Economic Development",
+   "sourceUrl": "https://visitfranklinsouthamptonva.com/event/christmas-bash-southampton-motor-speedway/",
+   "time": "11:00 AM - 5:00 PM",
+   "title": "Christmas Bash Toy Drive & Show at Southampton Motor Speedway",
+   "town": "Capron"
   },
   {
    "category": "Arts & Culture",
@@ -368,6 +368,7 @@
   },
   {
    "category": "Community",
+   "cost": "$20 per child, $5 per accompanying adult",
    "date": "2026-12-09",
    "desc": "Holiday crafts and treats from 6:00 to 6:30, then Singing Santa and five holiday characters perform from 6:30 to 7:15, with a visit with Santa after the show.",
    "details": "Holiday crafts and treats 6:00-6:30 PM. Singing Santa and five holiday characters perform 6:30-7:15 PM. Visit with Santa after the show. Advance reservations encouraged; seating limited.",
@@ -381,8 +382,7 @@
    "sourceUrl": "https://visitfranklinsouthamptonva.com/event/a-magical-evening-with-singing-santa-friends/",
    "time": "6:00 PM - 7:30 PM",
    "title": "A Magical Evening with Singing Santa & Friends",
-   "town": "Newsoms",
-   "cost": "$20 per child, $5 per accompanying adult"
+   "town": "Newsoms"
   },
   {
    "category": "Community",
@@ -502,6 +502,25 @@
    "worthTheDrive": true
   },
   {
+   "category": "Community",
+   "contact": "(757) 569-8453",
+   "cost": "$15 BBQ plate (fundraiser)",
+   "date": "2026-12-12",
+   "desc": "Festive afternoon at the farm: Christmas market with local vendors, photos with Santa, and a $15 BBQ market plate fundraiser supporting a Southampton County Farm Family Appreciation Dinner planned for March.",
+   "details": "Christmas market with local vendors and photos with Santa. $15 BBQ market plate fundraiser supporting a Southampton County Farm Family Appreciation Dinner planned for March. Organizer: Goose Hill Farm, (757) 569-8453. A distinct special event on the same day as the regular Goose Hill Saturday Market.",
+   "id": "sw-christmas-at-goose-hill-farm-2026",
+   "organizer": "Goose Hill Farm",
+   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/8cfacf52d805d5ee3442795e93ba9c55.jpg",
+   "photoAi": true,
+   "place": "Goose Hill Farm, 22173 Sedley Road, Franklin, VA",
+   "short": "Christmas market, photos with Santa, and BBQ fundraiser",
+   "sourceName": "Franklin Southampton Economic Development",
+   "sourceUrl": "https://visitfranklinsouthamptonva.com/event/christmas-at-goose-hill-farm/",
+   "time": "12:00 PM – 3:00 PM",
+   "title": "Christmas at Goose Hill Farm",
+   "town": "Franklin"
+  },
+  {
    "category": "Parade",
    "cost": "Free",
    "date": "2026-12-12",
@@ -605,6 +624,25 @@
    "time": "1:00 PM - 4:00 PM",
    "title": "Learn the Art of Blacksmithing",
    "town": "Courtland"
+  },
+  {
+   "category": "Community",
+   "contact": "(757) 859-6400",
+   "cost": "Free",
+   "date": "2026-12-13",
+   "desc": "Santa stops by the fire department for an afternoon visit with photo opportunities for kids and families.",
+   "details": "Santa stops by the Ivor Volunteer Fire Department for an afternoon visit, with photo opportunities for kids and families. Organizer: Ivor Volunteer Fire Department, (757) 859-6400.",
+   "id": "sw-visit-santa-ivor-vfd-2026",
+   "organizer": "Ivor Volunteer Fire Department",
+   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/2cb95bac69207b58f81776081d938608.jpg",
+   "photoAi": true,
+   "place": "Ivor Volunteer Fire Department, 8295 Main Street, Ivor, VA",
+   "short": "Santa visit with photo opportunities",
+   "sourceName": "Franklin Southampton Economic Development",
+   "sourceUrl": "https://visitfranklinsouthamptonva.com/event/visit-santa-ivor-fire-department/",
+   "time": "2:00 PM – 4:00 PM",
+   "title": "Visit Santa at Ivor Volunteer Fire Department",
+   "town": "Ivor"
   },
   {
    "category": "Parade",
