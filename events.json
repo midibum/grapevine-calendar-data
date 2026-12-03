@@ -1,5 +1,5 @@
 {
- "count": 62,
+ "count": 61,
  "events": [
   {
    "category": "Community",
@@ -53,24 +53,6 @@
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/united-way-gingerbread-house-challenge-6257",
    "time": "All day",
    "title": "United Way Gingerbread House Challenge"
-  },
-  {
-   "category": "Community",
-   "contact": "757-452-2737",
-   "cost": "Free",
-   "date": "2026-12-02",
-   "desc": "Free medical care every Wednesday. Services: acute illness treatments (colds, ear infections, sinus infections, strep throat), school and sports physicals, vision screenings, health promotion and education, and health assessments.",
-   "details": "Note: The listing's recurring Date/Time line reads 9 AM - 3:30 AM, a typo for 3:30 PM; the Time field reads 9:00 AM - 3:30 PM EST.",
-   "id": "ch-45-odu-community-care-free-medical-care",
-   "organizer": "ODU Community Care",
-   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/2b605aba62a7.jpg",
-   "photoCaption": "Event Graphic created by Whittington Station for this listing. Tap to view full size.",
-   "place": "J. P. King Career and Technical Academy, 501 Charles Street, Franklin, VA",
-   "short": "ODU Community Care - Free",
-   "sourceUrl": "https://fsachamber.chambermaster.com/events/details/odu-community-care-free-medical-care-12-02-2026-5815",
-   "time": "9:00 AM – 3:30 PM",
-   "title": "ODU Community Care - Free Medical Care",
-   "town": "Franklin"
   },
   {
    "category": "Festivals & Celebrations",
@@ -1091,6 +1073,6 @@
    "worthTheDrive": true
   }
  ],
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "version": 2
 }
