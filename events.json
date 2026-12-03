@@ -1,5 +1,5 @@
 {
- "count": 61,
+ "count": 60,
  "events": [
   {
    "category": "Community",
@@ -21,8 +21,8 @@
    "category": "Festivals & Celebrations",
    "cost": "Free",
    "date": "2026-11-27",
-   "desc": "A free drive-through light display at Sleepy Hole Park, open nightly from 5 to 9 PM, Nov 27 through Dec 30, with a walk-through night on Dec 19.",
-   "details": "Drive through the park to see the lights, 5:00–9:00 PM nightly. Free. Closed Dec 24–25. Walk-through night Dec 19, when the park is open to walkers instead of cars.",
+   "desc": "A free drive-through light display at Sleepy Hole Park, open 5 to 9 PM on select nights: Nov 27-29, Dec 3-6, Dec 10-18, Dec 20-23 and Dec 26-30, with a walk-through night on Dec 19.",
+   "details": "Drive through the park to see the lights, 5:00–9:00 PM on select nights: Nov 27–29, Dec 3–6, Dec 10–18, Dec 20–23, Dec 26–30. Free. Closed Dec 24–25. Walk-through night Dec 19, when the park is open to walkers instead of cars.",
    "drive": "Sleepy Hole Park, Suffolk · about 30 minutes from Franklin",
    "endDate": "2026-12-30",
    "id": "sw-suffolk-festival-of-lights-2026",
@@ -71,21 +71,6 @@
    "title": "City of Franklin Elf Parade & Tree Lighting Ceremony"
   },
   {
-   "category": "Community",
-   "cost": "$50 per team",
-   "date": "2026-12-03",
-   "desc": "2026 theme is Santa's Vacation. Entry fee $50 per team; deadline to register November 27; entry drop-off December 3; judging December 4-14; awards and reception December 14, 5:00-7:00 PM at the Village at Woods Edge.",
-   "details": "Website: http://www.franklinunitedway.org Note: Separate listing from the United Way Gingerbread House Challenge (Nov 27-Dec 14); this one lists the venue as 1404 N. High St.",
-   "endDate": "2026-12-14",
-   "id": "ch-31-united-way-2026-gingerbread-house-chal",
-   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/08326bb22fc9.jpg",
-   "place": "The Village at Woods Edge, 1404 N. High St",
-   "short": "United Way 2026",
-   "sourceUrl": "https://fsachamber.chambermaster.com/events/details/united-way-2026-gingerbread-house-challenge-6206",
-   "time": "All day",
-   "title": "United Way 2026 Gingerbread House Challenge"
-  },
-  {
    "category": "Festivals & Celebrations",
    "cost": "See organizer",
    "date": "2026-12-04",
@@ -97,7 +82,7 @@
    "place": "Downtown Franklin",
    "short": "City of Franklin",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/city-of-franklin-christmas-parade-6058",
-   "time": "7:00 PM – 8:00 PM",
+   "time": "7:00 PM – 9:00 PM",
    "title": "City of Franklin Christmas Parade",
    "town": "Franklin"
   },
@@ -156,7 +141,7 @@
   },
   {
    "category": "Fundraiser",
-   "cost": "See organizer",
+   "cost": "$20",
    "date": "2026-12-05",
    "desc": "A family-friendly holiday truck show and toy drive with custom trucks, show vehicles, vendors, awards and holiday fun, all supporting a community toy drive.",
    "details": "A family-friendly holiday truck show and toy drive with custom trucks, show vehicles, vendors, awards and holiday fun, all supporting a community toy drive.",
@@ -168,7 +153,7 @@
    "short": "A family-friendly holiday truck show and toy drive.",
    "sourceName": "Franklin Southampton Economic Development",
    "sourceUrl": "https://visitfranklinsouthamptonva.com/event/christmas-bash-southampton-motor-speedway/",
-   "time": "11:00 AM",
+   "time": "11:00 AM - 5:00 PM",
    "title": "Christmas Bash Toy Drive & Show at Southampton Motor Speedway",
    "town": "Capron"
   },
@@ -385,7 +370,7 @@
    "category": "Community",
    "date": "2026-12-09",
    "desc": "Holiday crafts and treats from 6:00 to 6:30, then Singing Santa and five holiday characters perform from 6:30 to 7:15, with a visit with Santa after the show.",
-   "details": "Holiday crafts and treats 6:00-6:30 PM. Singing Santa and five holiday characters perform 6:30-7:15 PM. Visit with Santa after the show.",
+   "details": "Holiday crafts and treats 6:00-6:30 PM. Singing Santa and five holiday characters perform 6:30-7:15 PM. Visit with Santa after the show. Advance reservations encouraged; seating limited.",
    "id": "fs-singing-santa-newsoms-2026",
    "organizer": "Newsoms United Methodist Church",
    "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/14e9c6810a6f.jpg",
@@ -396,7 +381,8 @@
    "sourceUrl": "https://visitfranklinsouthamptonva.com/event/a-magical-evening-with-singing-santa-friends/",
    "time": "6:00 PM - 7:30 PM",
    "title": "A Magical Evening with Singing Santa & Friends",
-   "town": "Newsoms"
+   "town": "Newsoms",
+   "cost": "$20 per child, $5 per accompanying adult"
   },
   {
    "category": "Community",
