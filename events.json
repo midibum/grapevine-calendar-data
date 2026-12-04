@@ -1,5 +1,5 @@
 {
- "count": 61,
+ "count": 64,
  "events": [
   {
    "category": "Community",
@@ -556,6 +556,25 @@
   },
   {
    "category": "Community",
+   "cost": "Free",
+   "date": "2026-12-12",
+   "desc": "Pick up a free Festive Passport at the Franklin Historical Museum, collect a sticker at each participating local business with a qualifying purchase, and turn in the finished passport by Jan 8 for a chance to win Franklin 250 merchandise. Restaurant Week runs Dec 12-20.",
+   "details": "Free passports available at the Franklin Historical Museum and participating restaurants starting Dec 12. Collect a sticker at each participating local business with a qualifying purchase; each sticker is a chance to win Franklin 250 merchandise. Turn in the finished passport at the Franklin Historical Museum or Franklin Municipal Building by Jan 8, 2027. Restaurant Week runs Dec 12-20, 2026.",
+   "endDate": "2026-12-20",
+   "id": "sw-franklin-festive-passport-2026",
+   "organizer": "Town of Franklin 250th Anniversary Committee",
+   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/b9bbe093caf981a4a67155945871cfc9.png",
+   "photoCaption": "Graphic from the Town of Franklin for A Wreath of Franklin and Restaurant Week.",
+   "place": "Franklin Historical Museum and participating local businesses, Franklin, VA",
+   "short": "Free shop-local passport: collect stickers at Franklin businesses for a chance at Franklin 250 merch.",
+   "sourceName": "Franklin Matters",
+   "sourceUrl": "https://www.franklinmatters.org/2026/12/introducing-franklin-festive-passport.html",
+   "time": "All day",
+   "title": "Franklin Festive Passport / Restaurant Week",
+   "town": "Franklin"
+  },
+  {
+   "category": "Community",
    "contact": "(757) 304-5270",
    "cost": "$50 adults, $25 kids (ages 3-12)",
    "date": "2026-12-13",
@@ -750,6 +769,24 @@
    "town": "Franklin"
   },
   {
+   "category": "Community",
+   "contact": "(757) 304-5310",
+   "date": "2026-12-18",
+   "desc": "An evening of holiday shopping in downtown Franklin with special deals, snacks and drinks, Kringle Cash to spend, swag bag giveaways, photo booths, and DIY oyster shell ornament making.",
+   "details": "Holiday shopping evening at participating downtown shops with special deals, snacks and drinks. Everyone gets Kringle Cash to spend, plus swag bag giveaways and photo booths. DIY oyster shell ornament making with Anchored in Faith, $10 per ornament. Hosted at Faded Cottage.",
+   "id": "fs-ladies-night-out-downtown-franklin-2026",
+   "organizer": "Faded Cottage",
+   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/9d6349720130990a6bf777ebe14d0e26.jpg",
+   "photoAi": true,
+   "place": "Faded Cottage, 110 N Main St, Franklin, VA",
+   "short": "Holiday shopping evening downtown with deals, Kringle Cash, and swag bags.",
+   "sourceName": "Franklin Southampton Economic Development",
+   "sourceUrl": "https://visitfranklinsouthamptonva.com/event/ladies-night-out-downtown-franklin/",
+   "time": "5:30 PM - 8:30 PM",
+   "title": "Ladies Night Out in Downtown Franklin",
+   "town": "Franklin"
+  },
+  {
    "category": "Arts & Culture",
    "cost": "$40",
    "date": "2026-12-18",
@@ -853,6 +890,24 @@
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/goose-hill-farm-farmers-market-12-19-2026-4781",
    "time": "9:00 AM – 12:00 PM",
    "title": "Goose Hill Farm Farmers Market",
+   "town": "Franklin"
+  },
+  {
+   "category": "Community",
+   "cost": "Free",
+   "date": "2026-12-20",
+   "desc": "A free Christmas gathering at the Barrett's Landing gazebo: a reading of the Christmas story, Christmas music, hot cocoa, and cookies. Everyone welcome, bring a friend.",
+   "details": "Hosted by Sycamore Baptist Church. A reading of the Christmas story, Christmas music, hot cocoa, and cookies. Everyone welcome, bring a friend. In case of rain it moves indoors to the Fairgrounds.",
+   "id": "fs-community-christmas-gathering-barretts-landing-2026",
+   "organizer": "Sycamore Baptist Church",
+   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/684b6b58aac098b73ff4d56e422357f0.jpg",
+   "photoAi": true,
+   "place": "Gazebo at Barrett's Landing, 100 E Barrett St, Franklin, VA",
+   "short": "Free Christmas story, music, cocoa and cookies at the Barrett's Landing gazebo.",
+   "sourceName": "Franklin Southampton Economic Development",
+   "sourceUrl": "https://visitfranklinsouthamptonva.com/event/community-christmas-gathering-at-barretts-landing/",
+   "time": "4:00 PM - 5:30 PM",
+   "title": "Community Christmas Gathering at Barrett's Landing",
    "town": "Franklin"
   },
   {
