@@ -1,5 +1,5 @@
 {
-  "count": 48,
+  "count": 47,
   "events": [
     {
       "category": "Community",
@@ -21,8 +21,8 @@
       "category": "Festivals & Celebrations",
       "cost": "Free",
       "date": "2026-11-27",
-      "desc": "A free drive-through light display at Sleepy Hole Park, open 5 to 9 PM on select nights: Nov 27-29, Dec 3-6, Dec 10-18, Dec 20-23 and Dec 26-30, with a walk-through night on Dec 19.",
-      "details": "Drive through the park to see the lights, 5:00–9:00 PM on select nights: Nov 27–29, Dec 3–6, Dec 10–18, Dec 20–23, Dec 26–30. Free. Closed Dec 24–25. Walk-through night Dec 19, when the park is open to walkers instead of cars.",
+      "desc": "A free drive-through light display at Sleepy Hole Park, open 5 to 9 PM on select nights: Dec 3-6, Dec 10-18, Dec 20-23 and Dec 26-30, with a walk-through night on Dec 19. Opening weekend Nov 27-29 was postponed due to storm damage.",
+      "details": "Drive through the park to see the lights, 5:00–9:00 PM on select nights: Dec 3–6, Dec 10–18, Dec 20–23, Dec 26–30. Free. Closed Dec 24–25. Walk-through night Dec 19, when the park is open to walkers instead of cars. Note: the opening weekend (Nov 27–29) was postponed due to storm damage.",
       "drive": "Sleepy Hole Park, Suffolk · about 30 minutes from Franklin",
       "endDate": "2026-12-30",
       "id": "sw-suffolk-festival-of-lights-2026",
@@ -150,7 +150,7 @@
       "cost": "$20 adults; under 18 free with a parent or guardian; Christmas Market free",
       "date": "2026-12-11",
       "desc": "The 40th annual tour of Murfreesboro's historic homes and churches, all dressed for Christmas, plus a Christmas Market at 407 Williams Street.",
-      "details": "Tour hours are 5:00–8:00 PM both nights. Admission is $20 for adults; under 18 free with a parent or guardian. The Christmas Market at 407 Williams Street is free to browse. Start at the Murfreesboro Historical Association, 116 E. Main Street.",
+      "details": "Tour hours are 5:00–8:00 PM both nights. Admission is $20 for adults; under 18 free with a parent or guardian. The Christmas Market at 407 Williams Street is free to browse; market hours are 4:00–8:30 PM both nights. Start at the Murfreesboro Historical Association, 116 E. Main Street.",
       "drive": "Murfreesboro, NC · about 25 minutes from Franklin",
       "endDate": "2026-12-12",
       "id": "sw-candlelight-christmas-tour-murfreesboro-2026",
@@ -326,7 +326,7 @@
       "short": "Free holiday photos with Santa for kids and families.",
       "sourceName": "Franklin Southampton Economic Development",
       "sourceUrl": "https://visitfranklinsouthamptonva.com/event/free-pictures-with-santa-franklin-va/",
-      "time": "12:00 PM",
+      "time": "12:00 PM - 5:00 PM",
       "title": "Free Pictures with Santa Claus",
       "town": "Franklin"
     },
@@ -420,17 +420,17 @@
     {
       "category": "Festivals & Celebrations",
       "date": "2026-12-15",
-      "desc": "A festive evening of holiday entertainment, family activities and community fellowship in downtown Franklin. No venue or organizer has been published yet; additional details will be announced as they become available.",
-      "details": "Holiday entertainment, family activities and community fellowship. No venue or organizer has been published yet; additional details will be announced as they become available.",
+      "desc": "A festive evening of holiday entertainment, family activities and community fellowship at Franklin Baptist Church, featuring a community choir.",
+      "details": "Holiday entertainment, family activities and community fellowship, with a community choir. Venue: Franklin Baptist Church, 208 N. High Street, Franklin, VA.",
       "id": "fs-franklin-holiday-happening-2026",
       "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/85be2ba7145c.jpg",
       "photoAi": true,
-      "place": "Downtown Franklin, VA",
+      "place": "Franklin Baptist Church, 208 N. High St, Franklin, VA",
       "short": "A festive evening of holiday entertainment, family activities and community fellowship in downtown Franklin.",
       "sourceName": "Franklin Southampton Economic Development",
       "sourceUrl": "https://visitfranklinsouthamptonva.com/event/franklin-holiday-happening/",
       "time": "7:00 PM - 9:00 PM",
-      "title": "Franklin Holiday Happening",
+      "title": "Franklin Holiday Happening & Community Choir",
       "town": "Franklin"
     },
     {
@@ -511,7 +511,7 @@
       "cost": "$40",
       "date": "2026-12-18",
       "desc": "A relaxed Friday night at Rawls Museum Arts: Kenny King leads a guided watercolor session while you sip wine and snack on hors d'oeuvres. $40, and all the painting guidance is included.",
-      "details": "Guided watercolor painting, wine and hors d'oeuvres included. $40.",
+      "details": "Guided watercolor painting, wine and hors d'oeuvres included. $40. Advance registration required.",
       "id": "fs-wine-watercolor-kenny-king-2026",
       "organizer": "Rawls Museum Arts",
       "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/f863ff76c76d.jpg",
@@ -834,26 +834,6 @@
       "time": "6:00 PM – 9:00 PM",
       "title": "First Pitch Dinner for Camp Community College Baseball",
       "town": "Franklin"
-    },
-    {
-      "category": "Festivals & Celebrations",
-      "cost": "Admission (2027 prices to be announced)",
-      "date": "2027-10-07",
-      "desc": "The 49th annual Suffolk Peanut Fest, four days of concerts, carnival rides, food, and family fun at the Suffolk Executive Airport, Oct 7–10, 2027.",
-      "details": "Dates announced by the organizers on Oct 11, 2026. Hours and 2027 admission prices have not been announced yet; 2026 admission was $10–$30. Check SuffolkPeanutFest.com for updates.",
-      "drive": "Suffolk Executive Airport · about 40 minutes from Franklin",
-      "endDate": "2027-10-10",
-      "id": "sw-suffolk-peanut-fest-2027",
-      "organizer": "Suffolk Festivals, Inc.",
-      "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/0472c355d779.jpg",
-      "place": "Suffolk Executive Airport, 1410 Airport Rd, Suffolk, VA",
-      "short": "Peanut Fest",
-      "sourceName": "Suffolk Peanut Fest",
-      "sourceUrl": "https://www.facebook.com/SuffolkPeanutFest/posts/pfbid02bC1o2phFqACpJeQtk6wTcG1oqEnjJ3Mya1sb7PsZ8DngJx7q5mP2gMGs5eBXJtCNl",
-      "time": "All day",
-      "title": "Suffolk Peanut Fest",
-      "town": "Suffolk",
-      "worthTheDrive": true
     }
   ],
   "updated": "2026-12-07",
