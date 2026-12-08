@@ -1,5 +1,5 @@
 {
- "count": 48,
+ "count": 49,
  "events": [
   {
    "category": "Community",
@@ -22,8 +22,8 @@
    "cost": "Free",
    "date": "2026-11-27",
    "desc": "A free drive-through light display at Sleepy Hole Park, open 5 to 9 PM on select nights: Dec 3-6, Dec 10-18, Dec 20-23 and Dec 26-30, with a walk-through night on Dec 19. Opening weekend Nov 27-29 was postponed due to storm damage.",
-   "details": "Drive through the park to see the lights, 5:00\u20139:00 PM on select nights: Dec 3\u20136, Dec 10\u201318, Dec 20\u201323, Dec 26\u201330. Free. Closed Dec 24\u201325. Walk-through night Dec 19, when the park is open to walkers instead of cars. Note: the opening weekend (Nov 27\u201329) was postponed due to storm damage.",
-   "drive": "Sleepy Hole Park, Suffolk \u00b7 about 30 minutes from Franklin",
+   "details": "Drive through the park to see the lights, 5:00–9:00 PM on select nights: Dec 3–6, Dec 10–18, Dec 20–23, Dec 26–30. Free. Closed Dec 24–25. Walk-through night Dec 19, when the park is open to walkers instead of cars. Note: the opening weekend (Nov 27–29) was postponed due to storm damage.",
+   "drive": "Sleepy Hole Park, Suffolk · about 30 minutes from Franklin",
    "endDate": "2026-12-30",
    "id": "sw-suffolk-festival-of-lights-2026",
    "organizer": "City of Suffolk Parks & Recreation",
@@ -33,7 +33,7 @@
    "short": "Festival of Lights",
    "sourceName": "92.9 The Wave",
    "sourceUrl": "https://www.929thewave.com/2026/11/10/2026-guide-to-holiday-events-and-light-displays-in-coastal-virginia/",
-   "time": "5:00 \u2013 9:00 PM",
+   "time": "5:00 – 9:00 PM",
    "title": "Suffolk Festival of Lights",
    "town": "Suffolk",
    "worthTheDrive": true
@@ -67,7 +67,7 @@
    "place": "River Road Farm, 1300 N. High St, Franklin",
    "short": "River Road Farm Tuesday",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/river-road-farm-tuesday-markets-12-08-2026-4980",
-   "time": "4:30 PM \u2013 6:00 PM",
+   "time": "4:30 PM – 6:00 PM",
    "title": "River Road Farm Tuesday Markets",
    "town": "Franklin"
   },
@@ -121,7 +121,7 @@
    "place": "J. P. King Career and Technical Academy, 501 Charles Street, Franklin, VA",
    "short": "ODU Community Care - Free",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/odu-community-care-free-medical-care-12-09-2026-5816",
-   "time": "9:00 AM \u2013 3:30 PM",
+   "time": "9:00 AM – 3:30 PM",
    "title": "ODU Community Care - Free Medical Care",
    "town": "Franklin"
   },
@@ -130,8 +130,8 @@
    "cost": "Free",
    "date": "2026-12-10",
    "desc": "Murfreesboro's Christmas parade rolls down Main Street at 6 PM, part of the town's Christmas in Murfreesboro celebration.",
-   "details": "The parade is at 6:00 PM on Main Street. Free to watch. Part of Christmas in Murfreesboro, which also includes the Candlelight Christmas Tour and Market, Dec 11\u201312.",
-   "drive": "Murfreesboro, NC \u00b7 about 25 minutes from Franklin",
+   "details": "The parade is at 6:00 PM on Main Street. Free to watch. Part of Christmas in Murfreesboro, which also includes the Candlelight Christmas Tour and Market, Dec 11–12.",
+   "drive": "Murfreesboro, NC · about 25 minutes from Franklin",
    "id": "sw-murfreesboro-christmas-parade-2026",
    "organizer": "Murfreesboro Historical Association",
    "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/c01ac63cdd15.jpg",
@@ -150,8 +150,8 @@
    "cost": "$20 adults; under 18 free with a parent or guardian; Christmas Market free",
    "date": "2026-12-11",
    "desc": "The 40th annual tour of Murfreesboro's historic homes and churches, all dressed for Christmas, plus a Christmas Market at 407 Williams Street.",
-   "details": "Tour hours are 5:00\u20138:00 PM both nights. Admission is $20 for adults; under 18 free with a parent or guardian. The Christmas Market at 407 Williams Street is free to browse; market hours are 4:00\u20138:30 PM both nights. Start at the Murfreesboro Historical Association, 116 E. Main Street.",
-   "drive": "Murfreesboro, NC \u00b7 about 25 minutes from Franklin",
+   "details": "Tour hours are 5:00–8:00 PM both nights. Admission is $20 for adults; under 18 free with a parent or guardian. The Christmas Market at 407 Williams Street is free to browse; market hours are 4:00–8:30 PM both nights. Start at the Murfreesboro Historical Association, 116 E. Main Street.",
+   "drive": "Murfreesboro, NC · about 25 minutes from Franklin",
    "endDate": "2026-12-12",
    "id": "sw-candlelight-christmas-tour-murfreesboro-2026",
    "organizer": "Murfreesboro Historical Association",
@@ -160,7 +160,7 @@
    "short": "Candlelight Tour",
    "sourceName": "Murfreesboro Historical Association",
    "sourceUrl": "https://www.facebook.com/MurfreesboroHAORG/posts/pfbid027zbmmfFUCvCpc1ndZHEeTFZuLgkrFpeo1LujwvnyDjp5ifoQvkCrtfLfDFvjqQF5l",
-   "time": "5:00 \u2013 8:00 PM",
+   "time": "5:00 – 8:00 PM",
    "title": "40th Annual Candlelight Christmas Tour & Market",
    "town": "Murfreesboro, NC",
    "worthTheDrive": true
@@ -169,9 +169,9 @@
    "category": "Festivals & Celebrations",
    "cost": "Free",
    "date": "2026-12-11",
-   "desc": "A free living nativity with live actors and animals \u2014 walk through Bethlehem and relive the first Christmas.",
+   "desc": "A free living nativity with live actors and animals — walk through Bethlehem and relive the first Christmas.",
    "details": "Free annual living nativity with 80-plus actors and live animals (camel, goats, sheep, donkey, alpacas). Walk through Bethlehem village; tours every few minutes, 5:30-8:30 PM, Friday through Sunday. Contact (757) 357-5718.",
-   "drive": "Smithfield \u00b7 about 40 minutes from Franklin",
+   "drive": "Smithfield · about 40 minutes from Franklin",
    "endDate": "2026-12-13",
    "id": "sw-journey-of-christmas-smithfield-2026",
    "organizer": "Calvary Baptist Church Smithfield",
@@ -180,7 +180,7 @@
    "short": "Journey of Christmas",
    "sourceName": "Calvary Baptist Church Smithfield",
    "sourceUrl": "https://www.CalvaryBaptistSmithfield.com/Journey-of-Christmas/",
-   "time": "5:30 \u2013 8:30 PM",
+   "time": "5:30 – 8:30 PM",
    "title": "Journey of Christmas",
    "town": "Smithfield",
    "worthTheDrive": true
@@ -210,7 +210,7 @@
    "date": "2026-12-12",
    "desc": "Smithfield's old-fashioned Christmas parade down Main Street, with floats, dancers, marching units, bands, and Santa.",
    "details": "Annual parade on the second Saturday in December, through downtown historic Smithfield. Floats, dancers, marching units, police and fire departments, bands, and Santa. Free. Applications at genuinesmithfieldva.com or (757) 357-5182.",
-   "drive": "Downtown Smithfield \u00b7 about 40 minutes from Franklin",
+   "drive": "Downtown Smithfield · about 40 minutes from Franklin",
    "id": "sw-downtown-smithfield-christmas-parade-2026",
    "organizer": "Smithfield & Isle of Wight Tourism",
    "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/acd36568b5f7a01c268f9c1863d5a585.jpg",
@@ -219,7 +219,7 @@
    "short": "Smithfield Parade",
    "sourceName": "Virginia.org",
    "sourceUrl": "https://www.virginia.org/event/downtown-smithfield-christmas-parade/432/",
-   "time": "10:30 AM \u2013 12:00 PM",
+   "time": "10:30 AM – 12:00 PM",
    "title": "Downtown Smithfield Christmas Parade",
    "town": "Smithfield",
    "worthTheDrive": true
@@ -239,7 +239,7 @@
    "short": "Christmas market, photos with Santa, and BBQ fundraiser",
    "sourceName": "Franklin Southampton Economic Development",
    "sourceUrl": "https://visitfranklinsouthamptonva.com/event/christmas-at-goose-hill-farm/",
-   "time": "12:00 PM \u2013 3:00 PM",
+   "time": "12:00 PM – 3:00 PM",
    "title": "Christmas at Goose Hill Farm",
    "town": "Franklin"
   },
@@ -249,7 +249,7 @@
    "date": "2026-12-12",
    "desc": "The City of Suffolk's holiday parade rolls down Main Street at 7 PM, with floats, bands, and Santa, all to the theme 'Christmas Carols.'",
    "details": "The parade steps off at 7:00 PM from Main Street and Washington Street. The theme is 'Christmas Carols.' Free to watch. Bring a chair and bundle up.",
-   "drive": "Downtown Suffolk \u00b7 about 30 minutes from Franklin",
+   "drive": "Downtown Suffolk · about 30 minutes from Franklin",
    "id": "sw-suffolk-holiday-parade-2026",
    "organizer": "City of Suffolk Parks & Recreation",
    "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/0c54b71bbb48.jpg",
@@ -289,7 +289,7 @@
    "place": "22173 Sedley Road, Franklin",
    "short": "Goose Hill Farm Farmers",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/goose-hill-farm-farmers-market-12-12-2026-4780",
-   "time": "9:00 AM \u2013 12:00 PM",
+   "time": "9:00 AM – 12:00 PM",
    "title": "Goose Hill Farm Farmers Market",
    "town": "Franklin"
   },
@@ -363,7 +363,7 @@
    "short": "Santa visit with photo opportunities",
    "sourceName": "Franklin Southampton Economic Development",
    "sourceUrl": "https://visitfranklinsouthamptonva.com/event/visit-santa-ivor-fire-department/",
-   "time": "2:00 PM \u2013 4:00 PM",
+   "time": "2:00 PM – 4:00 PM",
    "title": "Visit Santa at Ivor Volunteer Fire Department",
    "town": "Ivor"
   },
@@ -396,7 +396,7 @@
    "short": "Gingerbread Reception",
    "sourceName": "Franklin-Southampton Area Chamber of Commerce Events Calendar",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/united-way-gingerbread-house-challenge-6257",
-   "time": "5:00\u20137:00 PM",
+   "time": "5:00–7:00 PM",
    "title": "Annual Gingerbread Reception",
    "town": "Franklin"
   },
@@ -413,7 +413,7 @@
    "place": "River Road Farm, 1300 N. High St, Franklin",
    "short": "River Road Farm Tuesday",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/river-road-farm-tuesday-markets-12-15-2026-4981",
-   "time": "4:30 PM \u2013 6:00 PM",
+   "time": "4:30 PM – 6:00 PM",
    "title": "River Road Farm Tuesday Markets",
    "town": "Franklin"
   },
@@ -447,7 +447,7 @@
    "place": "J. P. King Career and Technical Academy, 501 Charles Street, Franklin, VA",
    "short": "ODU Community Care - Free",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/odu-community-care-free-medical-care-12-16-2026-5817",
-   "time": "9:00 AM \u2013 3:30 PM",
+   "time": "9:00 AM – 3:30 PM",
    "title": "ODU Community Care - Free Medical Care",
    "town": "Franklin"
   },
@@ -462,7 +462,7 @@
    "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/christmas-gallery-southampton-high-2026.jpg",
    "place": "Southampton High School, 23350 Southampton Pkwy, Courtland, VA",
    "short": "Christmas Gallery",
-   "time": "4:30 PM \u2013 7:00 PM",
+   "time": "4:30 PM – 7:00 PM",
    "title": "Christmas Gallery at Southampton High School",
    "town": "Courtland"
   },
@@ -499,7 +499,7 @@
    "short": "Santa's Barn",
    "sourceName": "Franklin Southampton Economic Development",
    "sourceUrl": "https://visitfranklinsouthamptonva.com/event/santas-barn-at-gatherings-in-soco/",
-   "time": "2:00 PM \u2013 5:00 PM",
+   "time": "2:00 PM – 5:00 PM",
    "title": "Santa's Barn at Gatherings in SoCo",
    "town": "Franklin"
   },
@@ -555,7 +555,7 @@
    "sourceName": "Franklin-Southampton Area Chamber of Commerce Events Calendar",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/brewing-up-business-christmas-edition-6262",
    "time": "8:00 AM - 9:30 AM",
-   "title": "Brewing Up Business \u2014 Christmas Edition",
+   "title": "Brewing Up Business — Christmas Edition",
    "town": "Franklin"
   },
   {
@@ -572,7 +572,7 @@
    "short": "Community Christmas Dinner",
    "sourceName": "Surviving Off Of Broken Pieces, Inc. (Facebook)",
    "sourceUrl": "https://www.facebook.com/regina.crockett.7/posts/pfbid02p9NyHwdbB8QDNK5x6nRzn5WWzi3rDahKTwFsDBJbSwcjEZZQ5MPhLHPMsiCczCFMl",
-   "time": "1:00 PM \u2013 3:00 PM",
+   "time": "1:00 PM – 3:00 PM",
    "title": "THE HUB Community Christmas Dinner",
    "town": "Franklin"
   },
@@ -623,7 +623,7 @@
    "place": "22173 Sedley Road, Franklin",
    "short": "Goose Hill Farm Farmers",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/goose-hill-farm-farmers-market-12-19-2026-4781",
-   "time": "9:00 AM \u2013 12:00 PM",
+   "time": "9:00 AM – 12:00 PM",
    "title": "Goose Hill Farm Farmers Market",
    "town": "Franklin"
   },
@@ -646,6 +646,24 @@
    "town": "Franklin"
   },
   {
+   "category": "Community",
+   "cost": "Free",
+   "date": "2026-12-20",
+   "desc": "Free Christmas fun at the firehouse: photos with Santa and the Grinch, a Christmas petting zoo, fire-truck hayrides, bounce house, snacks and Grinch Punch, ornament making, and letters to Santa.",
+   "details": "Hosted by Boykins Fire & Rescue. Photos with Santa and the Grinch, Christmas petting zoo, fire-truck-drawn hayrides, bounce house, snacks and Grinch Punch, ornament making, letters to Santa. Free.",
+   "id": "sw-pictures-with-santa-and-grinch-boykins-2026",
+   "organizer": "Boykins Fire & Rescue",
+   "photoAi": true,
+   "photoCaption": "AI illustration: Santa and the Grinch greeting families at a fire station Christmas event.",
+   "place": "Boykins Fire & Rescue, 18127 North Railroad Ave, Boykins, VA 23827",
+   "short": "Photos with Santa and the Grinch, petting zoo, hayrides, and more.",
+   "sourceName": "Franklin Southampton Economic Development",
+   "sourceUrl": "https://visitfranklinsouthamptonva.com/event/pictures-with-santa-and-the-grinch-boykins-va/",
+   "time": "5:00 PM - 8:00 PM",
+   "title": "Pictures with Santa and the Grinch at Boykins Fire & Rescue",
+   "town": "Boykins"
+  },
+  {
    "category": "Arts & Culture",
    "contact": "Send an Email link on the Chamber listing (no address shown)",
    "cost": "See organizer",
@@ -658,7 +676,7 @@
    "place": "River Road Farm, 1300 N. High St, Franklin",
    "short": "River Road Farm Tuesday",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/river-road-farm-tuesday-markets-12-22-2026-4982",
-   "time": "4:30 PM \u2013 6:00 PM",
+   "time": "4:30 PM – 6:00 PM",
    "title": "River Road Farm Tuesday Markets",
    "town": "Franklin"
   },
@@ -676,7 +694,7 @@
    "place": "J. P. King Career and Technical Academy, 501 Charles Street, Franklin, VA",
    "short": "ODU Community Care - Free",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/odu-community-care-free-medical-care-12-23-2026-5818",
-   "time": "9:00 AM \u2013 3:30 PM",
+   "time": "9:00 AM – 3:30 PM",
    "title": "ODU Community Care - Free Medical Care",
    "town": "Franklin"
   },
@@ -692,7 +710,7 @@
    "place": "22173 Sedley Road, Franklin",
    "short": "Goose Hill Farm Farmers",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/goose-hill-farm-farmers-market-12-26-2026-4782",
-   "time": "9:00 AM \u2013 12:00 PM",
+   "time": "9:00 AM – 12:00 PM",
    "title": "Goose Hill Farm Farmers Market",
    "town": "Franklin"
   },
@@ -709,7 +727,7 @@
    "place": "River Road Farm, 1300 N. High St, Franklin",
    "short": "River Road Farm Tuesday",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/river-road-farm-tuesday-markets-12-29-2026-4983",
-   "time": "4:30 PM \u2013 6:00 PM",
+   "time": "4:30 PM – 6:00 PM",
    "title": "River Road Farm Tuesday Markets",
    "town": "Franklin"
   },
@@ -727,7 +745,7 @@
    "place": "J. P. King Career and Technical Academy, 501 Charles Street, Franklin, VA",
    "short": "ODU Community Care - Free",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/odu-community-care-free-medical-care-12-30-2026-5819",
-   "time": "9:00 AM \u2013 3:30 PM",
+   "time": "9:00 AM – 3:30 PM",
    "title": "ODU Community Care - Free Medical Care",
    "town": "Franklin"
   },
@@ -743,7 +761,7 @@
    "place": "22173 Sedley Road, Franklin",
    "short": "Goose Hill Farm Farmers",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/goose-hill-farm-farmers-market-01-02-2027-4783",
-   "time": "9:00 AM \u2013 12:00 PM",
+   "time": "9:00 AM – 12:00 PM",
    "title": "Goose Hill Farm Farmers Market",
    "town": "Franklin"
   },
@@ -760,7 +778,7 @@
    "place": "River Road Farm, 1300 N. High St, Franklin",
    "short": "River Road Farm Tuesday",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/river-road-farm-tuesday-markets-01-05-2027-4984",
-   "time": "4:30 PM \u2013 6:00 PM",
+   "time": "4:30 PM – 6:00 PM",
    "title": "River Road Farm Tuesday Markets",
    "town": "Franklin"
   },
@@ -778,7 +796,7 @@
    "place": "J. P. King Career and Technical Academy, 501 Charles Street, Franklin, VA",
    "short": "ODU Community Care - Free",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/odu-community-care-free-medical-care-01-06-2027-5820",
-   "time": "9:00 AM \u2013 3:30 PM",
+   "time": "9:00 AM – 3:30 PM",
    "title": "ODU Community Care - Free Medical Care",
    "town": "Franklin"
   },
@@ -794,7 +812,7 @@
    "place": "22173 Sedley Road, Franklin",
    "short": "Goose Hill Farm Farmers",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/goose-hill-farm-farmers-market-01-09-2027-4784",
-   "time": "9:00 AM \u2013 12:00 PM",
+   "time": "9:00 AM – 12:00 PM",
    "title": "Goose Hill Farm Farmers Market",
    "town": "Franklin"
   },
@@ -812,7 +830,7 @@
    "short": "River Road Farm Tuesday",
    "sourceName": "Franklin-Southampton Area Chamber of Commerce Events Calendar",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/river-road-farm-tuesday-markets-01-12-2027-4985",
-   "time": "4:30 PM \u2013 6:00 PM",
+   "time": "4:30 PM – 6:00 PM",
    "title": "River Road Farm Tuesday Markets",
    "town": "Franklin"
   },
@@ -830,7 +848,7 @@
    "place": "J. P. King Career and Technical Academy, 501 Charles Street, Franklin, VA",
    "short": "ODU Community Care - Free",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/odu-community-care-free-medical-care-01-13-2027-5821",
-   "time": "9:00 AM \u2013 3:30 PM",
+   "time": "9:00 AM – 3:30 PM",
    "title": "ODU Community Care - Free Medical Care",
    "town": "Franklin"
   },
@@ -838,15 +856,15 @@
    "category": "Fundraiser",
    "cost": "See organizer",
    "date": "2027-01-23",
-   "desc": "Dinner fundraiser for the Paul D. Camp Community College baseball program, Saturday, January 23, 2027, 6:00\u20139:00 PM at The Hubs Vine in Franklin.",
-   "details": "Dinner fundraiser for the Paul D. Camp Community College baseball program. Saturday, January 23, 2027, 6:00\u20139:00 PM at The Hubs Vine, 1459 Armory Drive, Franklin. No ticket or price details on the Chamber listing.",
+   "desc": "Dinner fundraiser for the Paul D. Camp Community College baseball program, Saturday, January 23, 2027, 6:00–9:00 PM at The Hubs Vine in Franklin.",
+   "details": "Dinner fundraiser for the Paul D. Camp Community College baseball program. Saturday, January 23, 2027, 6:00–9:00 PM at The Hubs Vine, 1459 Armory Drive, Franklin. No ticket or price details on the Chamber listing.",
    "id": "ch-70-first-pitch-dinner-camp-baseball-2027",
    "organizer": "Paul D. Camp Community College",
    "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/507c7afa40f9ae411093523332a0a512.jpg",
    "place": "The Hubs Vine, 1459 Armory Drive, Franklin, VA",
    "short": "First Pitch Dinner",
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/first-pitch-dinner-for-camp-community-college-baseball-6231",
-   "time": "6:00 PM \u2013 9:00 PM",
+   "time": "6:00 PM – 9:00 PM",
    "title": "First Pitch Dinner for Camp Community College Baseball",
    "town": "Franklin"
   }
