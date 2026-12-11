@@ -1,5 +1,5 @@
 {
- "count": 48,
+ "count": 46,
  "events": [
   {
    "category": "Community",
@@ -53,44 +53,6 @@
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/united-way-gingerbread-house-challenge-6257",
    "time": "All day",
    "title": "United Way Gingerbread House Challenge"
-  },
-  {
-   "category": "Community",
-   "cost": "Free",
-   "date": "2026-12-10",
-   "desc": "A free screening of \"Young Washington,\" a film about George Washington's early life, as part of the America's 250th anniversary. All welcome.",
-   "details": "Free screening of \"Young Washington.\" All welcome.",
-   "id": "fs-america-250-movie-young-washington",
-   "organizer": "Blackwater Regional Library",
-   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/america-250-movie-young-washington-2026.jpg",
-   "photoAi": true,
-   "place": "Blackwater Regional Library, Courtland Branch, 22511 Main Street, Courtland, VA",
-   "short": "Young Washington",
-   "sourceName": "Franklin Southampton Economic Development",
-   "sourceUrl": "https://visitfranklinsouthamptonva.com/event/america-250-movie-young-washington/",
-   "time": "4:30 PM - 6:30 PM",
-   "title": "America 250 Movie: Young Washington",
-   "town": "Courtland"
-  },
-  {
-   "category": "Parade",
-   "cost": "Free",
-   "date": "2026-12-10",
-   "desc": "Murfreesboro's Christmas parade rolls down Main Street at 6 PM, part of the town's Christmas in Murfreesboro celebration.",
-   "details": "The parade is at 6:00 PM on Main Street. Free to watch. Part of Christmas in Murfreesboro, which also includes the Candlelight Christmas Tour and Market, Dec 11–12.",
-   "drive": "Murfreesboro, NC · about 25 minutes from Franklin",
-   "id": "sw-murfreesboro-christmas-parade-2026",
-   "organizer": "Murfreesboro Historical Association",
-   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/c01ac63cdd15.jpg",
-   "photoAi": true,
-   "place": "Main Street, Murfreesboro, NC",
-   "short": "Christmas Parade",
-   "sourceName": "Murfreesboro Historical Association",
-   "sourceUrl": "https://www.facebook.com/MurfreesboroHAORG/posts/pfbid027zbmmfFUCvCpc1ndZHEeTFZuLgkrFpeo1LujwvnyDjp5ifoQvkCrtfLfDFvjqQF5l",
-   "time": "6:00 PM",
-   "title": "Murfreesboro Christmas Parade",
-   "town": "Murfreesboro, NC",
-   "worthTheDrive": true
   },
   {
    "category": "Festivals & Celebrations",
@@ -851,6 +813,6 @@
    "town": "Franklin"
   }
  ],
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "version": 2
 }
