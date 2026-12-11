@@ -1,5 +1,5 @@
 {
- "count": 46,
+ "count": 51,
  "events": [
   {
    "category": "Community",
@@ -218,6 +218,20 @@
    "sourceUrl": "https://fsachamber.chambermaster.com/events/details/goose-hill-farm-farmers-market-12-12-2026-4780",
    "time": "9:00 AM – 12:00 PM",
    "title": "Goose Hill Farm Farmers Market",
+   "town": "Franklin"
+  },
+  {
+   "category": "Community",
+   "date": "2026-12-12",
+   "desc": "A Path from Crisis to Confidence: support workshop for women ages 18-50 rebuilding after crisis, including domestic violence, single mothers, incarceration, and recent release from a shelter. Healing, confidence, opportunity.",
+   "details": "Support workshop for women ages 18-50 rebuilding after crisis. RSVP by the Wednesday before each workshop; scan the QR code on the flyer to complete the interest form.",
+   "id": "sw-empower-her-gold-mind-workshop-2026-12-12",
+   "organizer": "Heart of Gold Shelter",
+   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/empower-her-gold-mind-workshop-2026.jpg",
+   "place": "Food Bank, 618 South Street, Franklin, VA 23851",
+   "short": "Support workshop for women rebuilding after crisis.",
+   "time": "9:30 AM - 11:30 AM",
+   "title": "Empower Her G.O.L.D. Mind Program Workshop",
    "town": "Franklin"
   },
   {
@@ -691,6 +705,21 @@
    "town": "Franklin"
   },
   {
+   "category": "Community",
+   "date": "2026-12-31",
+   "desc": "Ring in the New Year with live music by Cuz'n Kirk Experience at Tavern 125 in Murfreesboro.",
+   "details": "Ring in the New Year with live music by Cuz'n Kirk Experience at Tavern 125 in Murfreesboro.",
+   "id": "sw-new-years-cuzn-kirk-tavern-125-2026",
+   "organizer": "Tavern 125 and Cuz'n Kirk Experience",
+   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/new-years-cuzn-kirk-tavern-125-2026.jpg",
+   "place": "Tavern 125, 125 E Main St, Murfreesboro, NC 27855",
+   "short": "Ring in the New Year with live music at Tavern 125.",
+   "time": "7:00 PM",
+   "title": "New Years with Cuz'n Kirk",
+   "town": "Murfreesboro",
+   "worthTheDrive": true
+  },
+  {
    "category": "Festivals & Celebrations",
    "cost": "See organizer",
    "date": "2027-01-02",
@@ -795,6 +824,22 @@
   },
   {
    "category": "Fundraiser",
+   "contact": "Chris Butler, 757-663-9764; Gordon Presson, 757-653-8569",
+   "cost": "See organizer",
+   "date": "2027-01-22",
+   "desc": "Annual Dinner and Auction for wetlands conservation. Evening includes a special raffle for the ladies in attendance, sponsor drawings, live and silent auction, and several other raffles. Dinner catered by The Filling Station.",
+   "details": "Annual Dinner and Auction for wetlands conservation. Tickets: ducksunlimited.myeventscenter.com. Raffle packages available online. More information: Chris Butler, 757-663-9764; Gordon Presson, 757-653-8569.",
+   "id": "sw-ducks-unlimited-dinner-auction-2027",
+   "organizer": "Franklin-Southampton Ducks Unlimited",
+   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/ducks-unlimited-dinner-auction-2027.jpg",
+   "place": "Franklin/Southampton Agricultural Civic Center, 25374 New Market Rd, Courtland, VA 23837",
+   "short": "Annual dinner and auction for wetlands conservation.",
+   "time": "5:30 PM",
+   "title": "Franklin/Southampton Ducks Unlimited Dinner and Auction",
+   "town": "Courtland"
+  },
+  {
+   "category": "Fundraiser",
    "cost": "See organizer",
    "date": "2027-01-23",
    "desc": "Dinner fundraiser for the Paul D. Camp Community College baseball program, Saturday, January 23, 2027, 6:00–9:00 PM at The Hubs Vine in Franklin.",
@@ -808,6 +853,34 @@
    "time": "6:00 PM – 9:00 PM",
    "title": "First Pitch Dinner for Camp Community College Baseball",
    "town": "Franklin"
+  },
+  {
+   "category": "Community",
+   "contact": "Janet Joyner, 757-334-2171",
+   "date": "2027-02-07",
+   "desc": "Valentine's Day Pageant at Southampton High School. For information and registration, contact Janet Joyner, 757-334-2171.",
+   "details": "Valentine's Day Pageant at Southampton High School. Part of a two-pageant day, with the Battle of All Our Past Fair Queens at 5:00 PM. For information and registration, contact Janet Joyner, 757-334-2171.",
+   "id": "sw-valentines-day-pageant-2027",
+   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/valentines-day-pageant-2027.jpg",
+   "place": "Southampton High School, 23350 Southampton Pkwy, Courtland, VA 23837",
+   "short": "Valentine's Day pageant at Southampton High School.",
+   "time": "1:00 PM",
+   "title": "Valentine's Day Pageant",
+   "town": "Courtland"
+  },
+  {
+   "category": "Community",
+   "contact": "Dale Spivey, 757-742-1259",
+   "date": "2027-02-07",
+   "desc": "Battle of All Our Past Fair Queens at Southampton High School. For information and registration, contact Dale Spivey, 757-742-1259.",
+   "details": "Battle of All Our Past Fair Queens at Southampton High School. Part of a two-pageant day, with the Valentine's Day Pageant at 1:00 PM. For information and registration, contact Dale Spivey, 757-742-1259.",
+   "id": "sw-battle-past-fair-queens-2027",
+   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/battle-past-fair-queens-2027.jpg",
+   "place": "Southampton High School, 23350 Southampton Pkwy, Courtland, VA 23837",
+   "short": "Past fair queens compete at Southampton High School.",
+   "time": "5:00 PM",
+   "title": "Battle of All Our Past Fair Queens",
+   "town": "Courtland"
   }
  ],
  "updated": "2026-12-11",
