@@ -1,5 +1,5 @@
 {
- "count": 42,
+ "count": 43,
  "events": [
   {
    "category": "Community",
@@ -164,6 +164,27 @@
    "time": "3:00 PM",
    "title": "Boykins Christmas Parade",
    "town": "Boykins"
+  },
+  {
+   "category": "Parade",
+   "contact": "emporiajaycees@telpage.net",
+   "cost": "Free",
+   "date": "2026-12-13",
+   "desc": "The Emporia Jaycees Christmas Parade steps off at 4:00 PM in Emporia, this year's theme \"Songs of the Season.\" Lineup begins at 3:00 PM on Laurel Street. Santa rides the final firetruck, then pictures and cookies at Southern Virginia Medical Center.",
+   "details": "Parade steps off 4:00 PM. Lineup 3:00 PM on Laurel Street. Santa rides the final firetruck, followed by pictures and cookies at Southern Virginia Medical Center. Free.",
+   "drive": "Emporia · about 40 minutes from Franklin",
+   "id": "sw-emporia-jaycees-christmas-parade-2026",
+   "organizer": "Emporia Jaycees",
+   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/emporia-jaycees-christmas-parade-2026.jpg",
+   "photoAi": true,
+   "place": "1 Little St, Emporia, VA 23847",
+   "short": "Emporia Christmas parade, steps off 4 PM.",
+   "sourceName": "AllEvents",
+   "sourceUrl": "https://allevents.in/emporia/emporia-jaycees-christmas-parade-2026/200030972006456",
+   "time": "4:00 PM",
+   "title": "Emporia Jaycees Christmas Parade",
+   "town": "Emporia",
+   "worthTheDrive": true
   },
   {
    "category": "Community",
