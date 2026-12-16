@@ -1,5 +1,5 @@
 {
- "count": 34,
+ "count": 32,
  "events": [
   {
    "category": "Community",
@@ -37,40 +37,6 @@
    "title": "Suffolk Festival of Lights",
    "town": "Suffolk",
    "worthTheDrive": true
-  },
-  {
-   "category": "Arts & Culture",
-   "contact": "Send an Email link on the Chamber listing (no address shown)",
-   "cost": "See organizer",
-   "date": "2026-12-15",
-   "desc": "River Road Farm Tuesday Market, every Tuesday 4:30-6pm at 1300 N High St, Franklin, VA.",
-   "details": "River Road Farm Tuesday Market, every Tuesday 4:30-6pm at 1300 N High St, Franklin, VA.",
-   "id": "ch-52-river-road-farm-tuesday-markets",
-   "organizer": "River Road Farm",
-   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/339f196599267ef336727451bc9b9f7b.jpg",
-   "place": "River Road Farm, 1300 N. High St, Franklin",
-   "short": "River Road Farm Tuesday",
-   "sourceUrl": "https://fsachamber.chambermaster.com/events/details/river-road-farm-tuesday-markets-12-15-2026-4981",
-   "time": "4:30 PM \u2013 6:00 PM",
-   "title": "River Road Farm Tuesday Markets",
-   "town": "Franklin"
-  },
-  {
-   "category": "Festivals & Celebrations",
-   "cost": "Free",
-   "date": "2026-12-15",
-   "desc": "A festive evening of holiday entertainment, family activities and community fellowship at Franklin Baptist Church, featuring a community choir.",
-   "details": "Holiday entertainment, family activities and community fellowship, with a community choir. Venue: Franklin Baptist Church, 208 N. High Street, Franklin, VA.",
-   "id": "fs-franklin-holiday-happening-2026",
-   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/85be2ba7145c.jpg",
-   "photoAi": true,
-   "place": "Franklin Baptist Church, 208 N. High St, Franklin, VA",
-   "short": "A festive evening of holiday entertainment, family activities and community fellowship in downtown Franklin.",
-   "sourceName": "Franklin Southampton Economic Development",
-   "sourceUrl": "https://visitfranklinsouthamptonva.com/event/franklin-holiday-happening/",
-   "time": "7:00 PM - 9:00 PM",
-   "title": "Franklin Holiday Happening & Community Choir",
-   "town": "Franklin"
   },
   {
    "category": "Community",
@@ -580,6 +546,6 @@
    "town": "Courtland"
   }
  ],
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "version": 2
 }
