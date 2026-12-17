@@ -1,5 +1,5 @@
 {
- "count": 32,
+ "count": 31,
  "events": [
   {
    "category": "Community",
@@ -37,24 +37,6 @@
    "title": "Suffolk Festival of Lights",
    "town": "Suffolk",
    "worthTheDrive": true
-  },
-  {
-   "category": "Community",
-   "contact": "757-452-2737",
-   "cost": "Free",
-   "date": "2026-12-16",
-   "desc": "Free medical care every Wednesday. Services: acute illness treatments (colds, ear infections, sinus infections, strep throat), school and sports physicals, vision screenings, health promotion and education, and health assessments.",
-   "details": "Note: The listing's recurring Date/Time line reads 9 AM - 3:30 AM, a typo for 3:30 PM; the Time field reads 9:00 AM - 3:30 PM EST.",
-   "id": "ch-53-odu-community-care-free-medical-care",
-   "organizer": "ODU Community Care",
-   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/2b605aba62a7.jpg",
-   "photoCaption": "Event Graphic created by Whittington Station for this listing. Tap to view full size.",
-   "place": "J. P. King Career and Technical Academy, 501 Charles Street, Franklin, VA",
-   "short": "ODU Community Care - Free",
-   "sourceUrl": "https://fsachamber.chambermaster.com/events/details/odu-community-care-free-medical-care-12-16-2026-5817",
-   "time": "9:00 AM \u2013 3:30 PM",
-   "title": "ODU Community Care - Free Medical Care",
-   "town": "Franklin"
   },
   {
    "category": "Arts & Culture",
@@ -546,6 +528,6 @@
    "town": "Courtland"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "version": 2
 }
