@@ -1,13 +1,13 @@
 {
-  "count": 18,
+  "count": 17,
   "events": [
     {
       "category": "Festivals & Celebrations",
       "cost": "Free",
       "date": "2026-11-27",
       "desc": "A free drive-through light display at Sleepy Hole Park, open 5 to 9 PM on select nights: Dec 3-6, Dec 10-18, Dec 20-23 and Dec 26-30, with a walk-through night on Dec 19. Opening weekend Nov 27-29 was postponed due to storm damage.",
-      "details": "Drive through the park to see the lights, 5:00\u20139:00 PM on select nights: Dec 3\u20136, Dec 10\u201318, Dec 20\u201323, Dec 26\u201330. Free. Closed Dec 24\u201325. Walk-through night Dec 19, when the park is open to walkers instead of cars. Note: the opening weekend (Nov 27\u201329) was postponed due to storm damage.",
-      "drive": "Sleepy Hole Park, Suffolk \u00b7 about 30 minutes from Franklin",
+      "details": "Drive through the park to see the lights, 5:00–9:00 PM on select nights: Dec 3–6, Dec 10–18, Dec 20–23, Dec 26–30. Free. Closed Dec 24–25. Walk-through night Dec 19, when the park is open to walkers instead of cars. Note: the opening weekend (Nov 27–29) was postponed due to storm damage.",
+      "drive": "Sleepy Hole Park, Suffolk · about 30 minutes from Franklin",
       "endDate": "2026-12-30",
       "id": "sw-suffolk-festival-of-lights-2026",
       "organizer": "City of Suffolk Parks & Recreation",
@@ -17,27 +17,10 @@
       "short": "Festival of Lights",
       "sourceName": "92.9 The Wave",
       "sourceUrl": "https://www.929thewave.com/2026/11/10/2026-guide-to-holiday-events-and-light-displays-in-coastal-virginia/",
-      "time": "5:00 \u2013 9:00 PM",
+      "time": "5:00 – 9:00 PM",
       "title": "Suffolk Festival of Lights",
       "town": "Suffolk",
       "worthTheDrive": true
-    },
-    {
-      "category": "Arts & Culture",
-      "contact": "Send an Email link on the Chamber listing (no address shown)",
-      "cost": "See organizer",
-      "date": "2026-12-22",
-      "desc": "River Road Farm Tuesday Market, every Tuesday 4:30-6pm at 1300 N High St, Franklin, VA.",
-      "details": "River Road Farm Tuesday Market, every Tuesday 4:30-6pm at 1300 N High St, Franklin, VA.",
-      "id": "ch-56-river-road-farm-tuesday-markets",
-      "organizer": "River Road Farm",
-      "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/339f196599267ef336727451bc9b9f7b.jpg",
-      "place": "River Road Farm, 1300 N. High St, Franklin",
-      "short": "River Road Farm Tuesday",
-      "sourceUrl": "https://fsachamber.chambermaster.com/events/details/river-road-farm-tuesday-markets-12-22-2026-4982",
-      "time": "4:30 PM \u2013 6:00 PM",
-      "title": "River Road Farm Tuesday Markets",
-      "town": "Franklin"
     },
     {
       "category": "Community",
@@ -53,7 +36,7 @@
       "place": "J. P. King Career and Technical Academy, 501 Charles Street, Franklin, VA",
       "short": "ODU Community Care - Free",
       "sourceUrl": "https://fsachamber.chambermaster.com/events/details/odu-community-care-free-medical-care-12-23-2026-5818",
-      "time": "9:00 AM \u2013 3:30 PM",
+      "time": "9:00 AM – 3:30 PM",
       "title": "ODU Community Care - Free Medical Care",
       "town": "Franklin"
     },
@@ -69,7 +52,7 @@
       "place": "22173 Sedley Road, Franklin",
       "short": "Goose Hill Farm Farmers",
       "sourceUrl": "https://fsachamber.chambermaster.com/events/details/goose-hill-farm-farmers-market-12-26-2026-4782",
-      "time": "9:00 AM \u2013 12:00 PM",
+      "time": "9:00 AM – 12:00 PM",
       "title": "Goose Hill Farm Farmers Market",
       "town": "Franklin"
     },
@@ -86,7 +69,7 @@
       "place": "River Road Farm, 1300 N. High St, Franklin",
       "short": "River Road Farm Tuesday",
       "sourceUrl": "https://fsachamber.chambermaster.com/events/details/river-road-farm-tuesday-markets-12-29-2026-4983",
-      "time": "4:30 PM \u2013 6:00 PM",
+      "time": "4:30 PM – 6:00 PM",
       "title": "River Road Farm Tuesday Markets",
       "town": "Franklin"
     },
@@ -104,7 +87,7 @@
       "place": "J. P. King Career and Technical Academy, 501 Charles Street, Franklin, VA",
       "short": "ODU Community Care - Free",
       "sourceUrl": "https://fsachamber.chambermaster.com/events/details/odu-community-care-free-medical-care-12-30-2026-5819",
-      "time": "9:00 AM \u2013 3:30 PM",
+      "time": "9:00 AM – 3:30 PM",
       "title": "ODU Community Care - Free Medical Care",
       "town": "Franklin"
     },
@@ -135,7 +118,7 @@
       "place": "22173 Sedley Road, Franklin",
       "short": "Goose Hill Farm Farmers",
       "sourceUrl": "https://fsachamber.chambermaster.com/events/details/goose-hill-farm-farmers-market-01-02-2027-4783",
-      "time": "9:00 AM \u2013 12:00 PM",
+      "time": "9:00 AM – 12:00 PM",
       "title": "Goose Hill Farm Farmers Market",
       "town": "Franklin"
     },
@@ -152,7 +135,7 @@
       "place": "River Road Farm, 1300 N. High St, Franklin",
       "short": "River Road Farm Tuesday",
       "sourceUrl": "https://fsachamber.chambermaster.com/events/details/river-road-farm-tuesday-markets-01-05-2027-4984",
-      "time": "4:30 PM \u2013 6:00 PM",
+      "time": "4:30 PM – 6:00 PM",
       "title": "River Road Farm Tuesday Markets",
       "town": "Franklin"
     },
@@ -170,7 +153,7 @@
       "place": "J. P. King Career and Technical Academy, 501 Charles Street, Franklin, VA",
       "short": "ODU Community Care - Free",
       "sourceUrl": "https://fsachamber.chambermaster.com/events/details/odu-community-care-free-medical-care-01-06-2027-5820",
-      "time": "9:00 AM \u2013 3:30 PM",
+      "time": "9:00 AM – 3:30 PM",
       "title": "ODU Community Care - Free Medical Care",
       "town": "Franklin"
     },
@@ -186,7 +169,7 @@
       "place": "22173 Sedley Road, Franklin",
       "short": "Goose Hill Farm Farmers",
       "sourceUrl": "https://fsachamber.chambermaster.com/events/details/goose-hill-farm-farmers-market-01-09-2027-4784",
-      "time": "9:00 AM \u2013 12:00 PM",
+      "time": "9:00 AM – 12:00 PM",
       "title": "Goose Hill Farm Farmers Market",
       "town": "Franklin"
     },
@@ -204,7 +187,7 @@
       "short": "River Road Farm Tuesday",
       "sourceName": "Franklin-Southampton Area Chamber of Commerce Events Calendar",
       "sourceUrl": "https://fsachamber.chambermaster.com/events/details/river-road-farm-tuesday-markets-01-12-2027-4985",
-      "time": "4:30 PM \u2013 6:00 PM",
+      "time": "4:30 PM – 6:00 PM",
       "title": "River Road Farm Tuesday Markets",
       "town": "Franklin"
     },
@@ -222,7 +205,7 @@
       "place": "J. P. King Career and Technical Academy, 501 Charles Street, Franklin, VA",
       "short": "ODU Community Care - Free",
       "sourceUrl": "https://fsachamber.chambermaster.com/events/details/odu-community-care-free-medical-care-01-13-2027-5821",
-      "time": "9:00 AM \u2013 3:30 PM",
+      "time": "9:00 AM – 3:30 PM",
       "title": "ODU Community Care - Free Medical Care",
       "town": "Franklin"
     },
@@ -246,15 +229,15 @@
       "category": "Fundraiser",
       "cost": "See organizer",
       "date": "2027-01-23",
-      "desc": "Dinner fundraiser for the Paul D. Camp Community College baseball program, Saturday, January 23, 2027, 6:00\u20139:00 PM at The Hubs Vine in Franklin.",
-      "details": "Dinner fundraiser for the Paul D. Camp Community College baseball program. Saturday, January 23, 2027, 6:00\u20139:00 PM at The Hubs Vine, 1459 Armory Drive, Franklin. No ticket or price details on the Chamber listing.",
+      "desc": "Dinner fundraiser for the Paul D. Camp Community College baseball program, Saturday, January 23, 2027, 6:00–9:00 PM at The Hubs Vine in Franklin.",
+      "details": "Dinner fundraiser for the Paul D. Camp Community College baseball program. Saturday, January 23, 2027, 6:00–9:00 PM at The Hubs Vine, 1459 Armory Drive, Franklin. No ticket or price details on the Chamber listing.",
       "id": "ch-70-first-pitch-dinner-camp-baseball-2027",
       "organizer": "Paul D. Camp Community College",
       "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/507c7afa40f9ae411093523332a0a512.jpg",
       "place": "The Hubs Vine, 1459 Armory Drive, Franklin, VA",
       "short": "First Pitch Dinner",
       "sourceUrl": "https://fsachamber.chambermaster.com/events/details/first-pitch-dinner-for-camp-community-college-baseball-6231",
-      "time": "6:00 PM \u2013 9:00 PM",
+      "time": "6:00 PM – 9:00 PM",
       "title": "First Pitch Dinner for Camp Community College Baseball",
       "town": "Franklin"
     },
@@ -272,7 +255,7 @@
       "short": "New county history museum opens in Courtland.",
       "sourceName": "Franklin Southampton Economic Development",
       "sourceUrl": "https://visitfranklinsouthamptonva.com/event/southampton-history-museum-grand-opening/",
-      "time": "10:00 AM \u2013 5:00 PM",
+      "time": "10:00 AM – 5:00 PM",
       "title": "Southampton History Museum Grand Opening & Ribbon Cutting",
       "town": "Courtland"
     },
@@ -305,6 +288,6 @@
       "town": "Courtland"
     }
   ],
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "version": 2
 }
