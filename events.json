@@ -77,7 +77,7 @@
       "cost": "See organizer",
       "date": "2027-01-02",
       "desc": "Goose Hill Farm Farmer's Market, held every Saturday 9am-12pm.",
-      "details": "Note: The Chamber listing's Location field reads 22173 Sedley Road, Franklin, but the event poster shows 22090 Bethel Road, Franklin, VA 23851. Address not resolved.",
+      "details": "The Saturday Farm Market is at 22173 Sedley Road, Franklin, VA 23851 (the market's new location). Goose Hill Farm itself is at 22090 Bethel Road, but the market moved to Sedley Road.",
       "id": "ch-62-goose-hill-farm-farmers-market",
       "organizer": "Goose Hill Farm",
       "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/0058b5159bf0.jpg",
@@ -254,6 +254,6 @@
       "town": "Courtland"
     }
   ],
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "version": 2
 }
