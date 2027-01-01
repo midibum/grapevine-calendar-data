@@ -1,37 +1,6 @@
 {
- "count": 13,
+ "count": 11,
  "events": [
-  {
-   "category": "Community",
-   "date": "2026-12-31",
-   "desc": "Ring in the New Year with live music by Cuz'n Kirk Experience at Tavern 125 in Murfreesboro.",
-   "details": "Ring in the New Year with live music by Cuz'n Kirk Experience at Tavern 125 in Murfreesboro.",
-   "id": "sw-new-years-cuzn-kirk-tavern-125-2026",
-   "organizer": "Tavern 125 and Cuz'n Kirk Experience",
-   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/new-years-cuzn-kirk-tavern-125-2026.jpg",
-   "place": "Tavern 125, 125 E Main St, Murfreesboro, NC 27855",
-   "short": "Ring in the New Year with live music at Tavern 125.",
-   "time": "7:00 PM",
-   "title": "New Years with Cuz'n Kirk",
-   "town": "Murfreesboro",
-   "worthTheDrive": true
-  },
-  {
-   "category": "Community",
-   "date": "2026-12-31",
-   "desc": "New Life Church Global and Celebration Church are holding a combined New Year's Eve service in Franklin, and everyone is welcome.",
-   "details": "A combined New Year's Eve service with New Life Church Global and Celebration Church, Thursday, December 31, 2026, 7:00 to 9:00 PM at New Life, 1101 Johnson Circle, Franklin, VA. Open to everyone. Source: The Tidewater News.",
-   "id": "sw-new-life-celebration-new-years-eve-service-2026",
-   "organizer": "New Life Church Global and Celebration Church",
-   "photo": "https://raw.githubusercontent.com/midibum/grapevine-calendar-data/main/photos/new-life-celebration-new-years-eve-service-2026.jpg",
-   "photoAi": true,
-   "place": "New Life, 1101 Johnson Circle, Franklin, VA",
-   "short": "Combined New Year's Eve service, open to everyone.",
-   "sourceName": "The Tidewater News",
-   "time": "7:00 \u2013 9:00 PM",
-   "title": "New Life and Celebration New Year's Eve Service",
-   "town": "Franklin"
-  },
   {
    "category": "Festivals & Celebrations",
    "cost": "See organizer",
@@ -214,6 +183,6 @@
    "town": "Courtland"
   }
  ],
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "version": 2
 }
